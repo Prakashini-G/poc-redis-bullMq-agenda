@@ -1,0 +1,19 @@
+{
+  "name": "full-job-system",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "redis": "node redis-test.js",
+    "producer": "node src/bullmq/producer.js",
+    "worker": "node src/bullmq/worker.js",
+    "agenda": "node src/agenda/agenda.js"
+  },
+  "dependencies": {
+    "agenda": "^5.0.0",
+    "bullmq": "^5.0.0",
+    "dotenv": "^17.2.3",
+    "ioredis": "^5.4.1",
+    "mongodb": "^6.0.0"
+  }
+}
